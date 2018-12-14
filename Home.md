@@ -1,4 +1,5 @@
 Welcome to our Verilog Snake Game Wiki!
+By: Timothy Robinson and Ruoyu Xu 
 
 [Here is a link to a video of our game being played!](https://youtu.be/d792YDVcSM0)
 
